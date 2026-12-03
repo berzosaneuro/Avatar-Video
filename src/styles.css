@@ -57,3 +57,38 @@ textarea {
   padding: 12px;
   font: 12px/1.5 ui-monospace, Menlo, monospace;
 }
+
+/* ---- navegación y estudio de voz ---- */
+.tabs { display: flex; gap: 8px; margin: 0 0 16px; }
+.tabs button { flex: 1; background: var(--card); color: var(--muted); }
+.tabs button.on { background: var(--info); color: #0b1220; }
+h2 { font-size: 1.1rem; margin: 24px 0 8px; }
+.card { background: var(--card); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.muted { color: var(--muted); }
+.small { font-size: 0.85rem; margin: 6px 0 0; }
+.bar { height: 10px; background: #25314d; border-radius: 999px; overflow: hidden; margin: 10px 0 4px; }
+.bar div { height: 100%; background: var(--ok); transition: width 0.3s; }
+.prompt-text { font-size: 1.35rem; line-height: 1.4; margin: 6px 0 14px; font-weight: 600; }
+.meter { height: 8px; background: #25314d; border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+.meter div { height: 100%; background: var(--info); transition: width 0.08s; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+button.secondary { background: #25314d; color: var(--text); }
+button.stop { background: var(--fail); }
+button:disabled { opacity: 0.5; }
+button.link { min-height: 32px; padding: 0 8px; background: none; color: var(--info); font-weight: 600; }
+button.link.danger { color: var(--fail); margin-left: auto; }
+.badge.ok { background: var(--ok); }
+.badge.warn { background: var(--warn); }
+.badge.bad { background: var(--fail); }
+.badge.info { background: var(--info); }
+.badge { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: #0b1220; }
+.review { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.issue { color: var(--warn); margin: 0; font-size: 0.9rem; }
+audio { width: 100%; margin-top: 6px; }
+.takes { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.take { background: var(--card); border-radius: 12px; padding: 12px; }
+.take-head { display: flex; align-items: center; gap: 10px; }
+.take-text { margin: 6px 0 0; font-size: 0.95rem; }
+details summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+details textarea { margin-top: 8px; }

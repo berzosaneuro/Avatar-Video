@@ -9,9 +9,10 @@ App web propia para crear un clon de uno mismo: voz clonada + vídeo con labios 
 | Fase | Contenido | Estado |
 |---|---|---|
 | 0 | Diagnóstico: qué soporta cada dispositivo (WebGPU, WebCodecs, memoria…) | ✅ hecho |
-| 1 | Captura: grabar vídeo base y muestra de voz; guiones | pendiente |
+| 1a | **Estudio "Mi voz"**: grabación guiada en PCM sin compresión, control de calidad (ruido, saturación, volumen), textos propios y exportación del dataset (LJSpeech, .zip). Funciona en el iPad. | ✅ hecho y probado en Chromium con micrófono simulado; **sin probar aún en Safari/iPad** |
+| 1b | Captura de vídeo base; guiones | pendiente |
 | 2 | Subtítulos con Whisper en el navegador | pendiente |
-| 3 | Voz clonada en español en el navegador | **bloqueada, ver abajo** |
+| 3 | Entrenamiento y generación de la voz clonada | **necesita un equipo con GPU** (ver abajo). Pruebas hechas: la conversión de timbre (OpenVoice) y la clonación sin entrenar (XTTS) no sonaron como el usuario; el entrenamiento con más audio es el siguiente paso |
 | 4 | Labios sincronizados en el navegador | **por validar, ver abajo** |
 
 ## Riesgos conocidos (investigados, no resueltos)
